@@ -1,0 +1,124 @@
+/* --- GERAL --- */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(255, 255, 255);
+    font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #E0E0E0;
+}
+
+/* --- BARRA DE NAVEGAÇÃO --- */
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: rgb(5, 4, 4);
+}
+
+ul li {
+    float: left;
+}
+
+ul li a {
+    display: block;
+    color: rgb(255, 255, 255);
+    padding: 14px 16px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+
+/* --- PRODUTOS --- */
+.produtos {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.produto {
+    text-align: center;
+}
+
+
+.produto img {
+    height: 220px;
+    width: auto;
+    object-fit: contain;
+    gap: 20px;
+}
+
+.produto p {
+    color: #a11818;            /* cor do texto */
+    font-family: 'Arial', sans-serif; /* tipo de letra */
+    font-size: 18px;        /* tamanho */
+    font-weight: bold;      /* opcional */
+    margin-top: 20px;
+}
+
+/* LINKS DOS PRODUTOS */
+.produto a {
+    color: #000000;            /* cor preta */
+    text-decoration: none;   /* sem sublinhado */
+    font-weight: bold;       /* opcional */
+}
+
+/* hover opcional, efeito quando passa o rato */
+.produto a:hover {
+    color: #4870c7;             /* cinza escuro */
+}
+
+.frase {
+  color: #000000;         /* Cor da letra (aqui é um tom laranja) */
+  font-family: 'Arial', sans-serif;  /* Tipo da fonte */
+  font-size: 25px;        /* Tamanho da letra */
+  font-weight: bold;      /* Negrito, opcional */
+  text-align: center; 
+  
+}
+
+.texto {
+
+color :black;
+ font-family: 'Arial', sans-serif;  /* Tipo da fonte */
+  font-size: 10px;        /* Tamanho da letra */
+  font-weight: bold;      /* Negrito, opcional */
+  text-align: center; 
+
+}
+
+.Frase {
+   color: #000000;         /* Cor da letra (aqui é um tom laranja) */
+  font-family: 'Arial', sans-serif;  /* Tipo da fonte */
+  font-size: 25px;        /* Tamanho da letra */
+  font-weight: bold;      /* Negrito, opcional */
+  text-align: center; 
+
+}
+
+.centro {
+  text-align: center;
+}
+
+.form {
+    text-align: center;
+    
+    font-size: 25px
+
+}
+
+
+.footer {
+  font-size: 25px;
+  text-align: center;
+}
+
+
+
+
+
